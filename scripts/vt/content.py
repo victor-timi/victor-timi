@@ -1,7 +1,6 @@
 """Words and numbers shown on the profile panels."""
 
 PROOF = [
-    ("{products}", "products built, from first", "commit to production"),
     ("5+", "years as an independent", "engineer"),
     ("{total}", "contributions in the", "last 12 months"),
     ("1,000+", "test files across five", "client codebases"),

@@ -37,7 +37,7 @@ def write_readme():
     total = f"{load_contributions()['total']:,}"
     contact = " · ".join(f"[{label}]({url})" for label, url in CONTACT)
     also_names = ", ".join(name for name, _, _ in ALSO)
-    README.write_text(f"""<img alt="Victor Timi, senior AI and full-stack engineer. Builds software that holds up after launch." src="{src("assets/hero.webp")}" width="100%">
+    README.write_text(f"""<img alt="Victor Timi, senior AI and full-stack engineer. From whiteboard to production. Founder, Victor Timi Studio. Now building Weh Bible and ThinkIDX." src="{src("assets/hero.webp")}" width="100%">
 
 <img alt="{total} contributions in the last 12 months, most in private client repositories." src="{src("assets/hero-ribbon.svg")}" width="100%">
 
