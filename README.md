@@ -2,7 +2,7 @@
 
 <img alt="3,484 contributions in the last 12 months, most in private client repositories." src="assets/hero-ribbon.svg?v=7958a4c01d" width="100%">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/proof-dark.svg?v=54de7889f0"><img alt="16 products built. 5+ years independent. 3,484 contributions in the last 12 months. 1,000+ test files across five client codebases." src="assets/proof-light.svg?v=0ba067be4e" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/proof-dark.svg?v=54de7889f0"><img alt="15 products built. 5+ years independent. 3,484 contributions in the last 12 months. 1,000+ test files across five client codebases." src="assets/proof-light.svg?v=0ba067be4e" width="100%"></picture>
 
 ## Selected work
 
@@ -28,7 +28,7 @@ Most of what I build lives in private client repositories. These are the product
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-sdg-dark.svg?v=c7d5f61abb"><img alt="SDG Grants: A searchable grants database mapped to the 17 UN Sustainable Development Goals." src="assets/work-sdg-light.svg?v=02f073843b" width="49%"></picture>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/also-dark.svg?v=a2b661aaa9"><img alt="Also built: ISM, Job Sniper, Plan With a Pro, Vespucci, Flexecution, Automation, Bored of Studies, Skin by Zyphora." src="assets/also-light.svg?v=506d4811b2" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/also-dark.svg?v=d21df6b911"><img alt="Also built: ISM, Job Sniper, Plan With a Pro, Vespucci, Automation, Bored of Studies, Skin by Zyphora." src="assets/also-light.svg?v=e6d963c29a" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/how-dark.svg?v=9a26d76921"><img alt="How I build: standards a script enforces, from design tokens to migrations." src="assets/how-light.svg?v=1c85bfc751" width="100%"></picture>
 

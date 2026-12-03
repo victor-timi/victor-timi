@@ -91,8 +91,6 @@ ALSO = [
      "Twilio Voice · Google and Meta Ads"),
     ("Vespucci", "Multi-tenant travel SaaS with AI document extraction, double-entry accounting and LLM failover.",
      "Go · PostgreSQL · Keycloak"),
-    ("Flexecution", "Multi-tenant enterprise ERP with seven role-based access profiles.",
-     "TypeScript · Node.js"),
     ("Automation", "Voice, email and social automation that answers calls and books meetings.",
      "Go · VAPI · SignalWire · Nylas"),
     ("Bored of Studies", "Upgrade and care of a 632,000-member HSC forum, moved to XenForo 2.3 and PHP 8.4.",
