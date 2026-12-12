@@ -24,11 +24,11 @@ Most of what I build lives in private client repositories. These are the product
 </p>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-trellis-dark.svg?v=f6f61832c2"><img alt="Trellis24: Weekly reporting for a UK nursery group, with a voice planner and case management." src="assets/work-trellis-light.svg?v=948485f9e1" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-sdg-dark.svg?v=c7d5f61abb"><img alt="SDG Grants: A searchable grants database mapped to the 17 UN Sustainable Development Goals." src="assets/work-sdg-light.svg?v=02f073843b" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-trellis-dark.svg?v=f1ab23bd60"><img alt="Trellis24: Weekly reporting for a UK nursery group, with a voice planner and case management." src="assets/work-trellis-light.svg?v=69b9f21ecb" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-sdg-dark.svg?v=38b0e426fe"><img alt="SDG Grants: A searchable grants database mapped to the 17 UN Sustainable Development Goals." src="assets/work-sdg-light.svg?v=5612503322" width="49%"></picture>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/also-dark.svg?v=d21df6b911"><img alt="Also built: ISM, Job Sniper, Plan With a Pro, Vespucci, Automation, Bored of Studies, Skin by Zyphora." src="assets/also-light.svg?v=e6d963c29a" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/also-dark.svg?v=4e3e0730f9"><img alt="Also built: ISM, Job Sniper, Plan With a Pro, Vespucci, Automation, Bored of Studies, Skin by Zyphora." src="assets/also-light.svg?v=a3dfed0c5b" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/how-dark.svg?v=9a26d76921"><img alt="How I build: standards a script enforces, from design tokens to migrations." src="assets/how-light.svg?v=1c85bfc751" width="100%"></picture>
 
