@@ -1,8 +1,8 @@
 <img alt="Victor Timi, senior AI and full-stack engineer. From whiteboard to production. Founder, Victor Timi Studio. Now building Weh Bible and ThinkIDX." src="assets/hero.webp?v=f5a6242b94" width="100%">
 
-<img alt="4,323 contributions in the last 12 months, most in private client repositories." src="assets/hero-ribbon.svg?v=836986e01c" width="100%">
+<img alt="4,334 contributions in the last 12 months, most in private client repositories." src="assets/hero-ribbon.svg?v=05a9f1837b" width="100%">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/proof-dark.svg?v=ab6ef7caa1"><img alt="15 products built. 5+ years independent. 4,323 contributions in the last 12 months. 1,000+ test files across five client codebases." src="assets/proof-light.svg?v=acfd28ddb9" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/proof-dark.svg?v=0ddf2f35a7"><img alt="15 products built. 5+ years independent. 4,334 contributions in the last 12 months. 1,000+ test files across five client codebases." src="assets/proof-light.svg?v=3f310c6ace" width="100%"></picture>
 
 ## Selected work
 
